@@ -58,12 +58,13 @@ controller of the governance. The agent proposes; the artist disposes.
 - QR to this repo (goes public once the full presentation and demo are
   built). Q&A continues into the coffee break.
 
-## Materials to build
-- Slide deck: lean, mostly the artwork, the registry, and log excerpts.
-- Live demo runbook: exact commands, pre-staged clone, cloud sign-in check.
-- Audience worksheet: one page, motif registry template.
+## Materials (built Dec 1, 2026)
+- Slide deck: deck/devfest-pollard-workshop.pptx, 14 slides, artwork-led,
+  speaker notes carry the timing cues. Build script: build_deck.py.
+- Live demo runbook: RUNBOOK.md, exact commands, tested end to end.
+- Audience worksheet: WORKSHEET.md, one page per pair.
 - Fallbacks: pre-rendered panels, recorded runs, screenshots of the logs.
-- QR asset pointing at the public repo URL.
+- QR asset: deck/assets/qr-repo.png, pointing at the public repo URL.
 
 ## Demo footprint
 Runs entirely on Ollama Cloud models through the local governor.
