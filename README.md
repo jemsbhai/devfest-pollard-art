@@ -30,6 +30,17 @@ of the governance:
 - `policy_v3_visual.json` - visual-led series policy; neon also refused.
 - `run_example.py` - mixed-mode run: visual prompt, poem, soundscape.
 - `run_visual.py` - visual-led run: a three-panel triptych.
+- `run_audience.py` - audience-policy runner: medium (visual, audio,
+  mixed) and treatment (photograph, pencil sketch, spoken word, and
+  more) are governed policy fields, not agent choices.
+- `commit.py` - records the artist's commit in a run's decision log.
+- `WORKSHEET.md` - the audience worksheet: medium, treatment, motif
+  registry, one denied element, budget, one amendment.
+- `WORKSHOP.md` - the 40-minute interactive run of show.
+- `RUNBOOK.md` - exact live commands, pre-show checklist, fallbacks.
+- `audience_policy_template.json` - blank policy mirroring the worksheet.
+- `audience_example_miami.json` - a filled example: "Miami at Midnight,"
+  visual, pencil sketch only, tested end to end in runs/run6_audience_test.
 - Agent model: gpt-oss:120b-cloud via Ollama Cloud (no local models).
 
 ## What the runs showed (Dec 1, 2026)

@@ -1,0 +1,3 @@
+{"n": 1, "mode": "visual", "motif_ids": ["causeway_lights", "rain_slick_asphalt", "art_deco_facade", "neon_reflection", "palm_silhouette", "distant_thunder"], "treatment": "pencil_sketch", "est_cost": 120, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 120 of 600"}
+{"final": true, "status": "AWAITING_ARTIST_COMMIT", "approved_steps": 1, "proposals_seen": 1, "cost_spent": 120, "policy_version": 1}
+{"final": true, "status": "COMMITTED_BY_ARTIST", "artist": "Audience test group", "committed_at": "2026-12-02T02:21:25.751674+00:00"}

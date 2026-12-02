@@ -31,6 +31,7 @@ class Governor:
             "n": self.proposals_seen,
             "mode": proposal.get("mode"),
             "motif_ids": proposal.get("motif_ids"),
+            "treatment": proposal.get("treatment"),
             "est_cost": proposal.get("est_cost"),
         }
         if self.proposals_seen > self.max_proposals:
@@ -42,6 +43,12 @@ class Governor:
             return self._record({**base, "decision": "REJECTED",
                                  "reason": "MODE_NOT_ALLOWED",
                                  "detail": f"mode {mode!r} not in artist policy"})
+        admitted = (self.policy.get("treatments") or {}).get(mode)
+        if admitted is not None and proposal.get("treatment") not in admitted:
+            return self._record({**base, "decision": "REJECTED",
+                                 "reason": "TREATMENT_NOT_ADMITTED",
+                                 "detail": f"treatment {proposal.get('treatment')!r} not admitted for mode {mode!r}; "
+                                           f"artist admits: {admitted}"})
         motifs = proposal.get("motif_ids") or []
         if not motifs:
             return self._record({**base, "decision": "REJECTED",
