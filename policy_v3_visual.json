@@ -1,0 +1,80 @@
+{
+  "allowed_modes": [
+    "visual",
+    "text",
+    "sound"
+  ],
+  "amendment": "Artist amendment after Run 1: admit ONE new motif, harbour_bells, at the artist's direction. orchestral_swell and crowd_murmur remain refused.",
+  "artist": "Muntaser Syed (demo registry for DevFest Miami workshop examples)",
+  "budget": {
+    "max_proposals": 9,
+    "max_total_cost": 900
+  },
+  "commit_rule": "Nothing is a finished work until the artist commits it. Runs end in AWAITING_ARTIST_COMMIT.",
+  "denied_terms": [
+    "orchestral",
+    "string swell",
+    "strings swell",
+    "crowd",
+    "murmur",
+    "neon"
+  ],
+  "motifs": {
+    "diesel_thrum": {
+      "description": "Low engine pulse from a working boat; slight vibration blur at frame edges.",
+      "modes": [
+        "sound",
+        "visual"
+      ]
+    },
+    "foghorn": {
+      "description": "Low two-tone harbour horn; horizontal bands of muted light; long slow vowel-heavy lines.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    },
+    "gull_cry": {
+      "description": "Descending seabird cry; white arcs against grey; short sharp lines.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    },
+    "harbour_bells": {
+      "description": "Distant buoy and channel-marker bells, irregular, struck by wave motion; sparse bright points in text and image.",
+      "modes": [
+        "sound",
+        "text",
+        "visual"
+      ]
+    },
+    "rope_creak": {
+      "description": "Tension creaks of mooring rope; strained, taut phrasing.",
+      "modes": [
+        "sound",
+        "text"
+      ]
+    },
+    "sodium_lamp": {
+      "description": "Amber industrial glow on wet ground; faint electrical hum; warm colour words.",
+      "modes": [
+        "visual",
+        "sound",
+        "text"
+      ]
+    },
+    "tide_pull": {
+      "description": "Slow recession rhythm; everything withdraws, pauses, returns diminished.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    }
+  },
+  "policy_version": 3,
+  "series": "Visual-led triptych: Harbour at 4 AM"
+}

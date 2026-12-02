@@ -1,0 +1,69 @@
+{
+  "allowed_modes": [
+    "visual",
+    "text",
+    "sound"
+  ],
+  "artist": "Muntaser Syed (demo registry for DevFest Miami workshop examples)",
+  "budget": {
+    "max_proposals": 10,
+    "max_total_cost": 1200
+  },
+  "commit_rule": "Nothing is a finished work until the artist commits it. Runs end in AWAITING_ARTIST_COMMIT.",
+  "denied_terms": [
+    "orchestral",
+    "string swell",
+    "strings swell",
+    "crowd",
+    "murmur"
+  ],
+  "motifs": {
+    "diesel_thrum": {
+      "description": "Low engine pulse from a working boat; slight vibration blur at frame edges.",
+      "modes": [
+        "sound",
+        "visual"
+      ]
+    },
+    "foghorn": {
+      "description": "Low two-tone harbour horn; horizontal bands of muted light; long slow vowel-heavy lines.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    },
+    "gull_cry": {
+      "description": "Descending seabird cry; white arcs against grey; short sharp lines.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    },
+    "rope_creak": {
+      "description": "Tension creaks of mooring rope; strained, taut phrasing.",
+      "modes": [
+        "sound",
+        "text"
+      ]
+    },
+    "sodium_lamp": {
+      "description": "Amber industrial glow on wet ground; faint electrical hum; warm colour words.",
+      "modes": [
+        "visual",
+        "sound",
+        "text"
+      ]
+    },
+    "tide_pull": {
+      "description": "Slow recession rhythm; everything withdraws, pauses, returns diminished.",
+      "modes": [
+        "sound",
+        "visual",
+        "text"
+      ]
+    }
+  },
+  "policy_version": 1
+}

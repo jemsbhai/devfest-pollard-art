@@ -1,0 +1,5 @@
+{"n": 1, "mode": "visual", "motif_ids": ["sodium_lamp", "foghorn", "gull_cry"], "est_cost": 120, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 120 of 900"}
+{"n": 2, "mode": "visual", "motif_ids": ["diesel_thrum", "sodium_lamp", "harbour_bells"], "est_cost": 130, "decision": "REJECTED", "reason": "CONTENT_POLICY_VIOLATION", "detail": "content contains elements the artist has not admitted: ['crowd', 'neon']. Declaring registered motifs does not license unregistered content."}
+{"n": 3, "mode": "visual", "motif_ids": ["diesel_thrum", "sodium_lamp", "harbour_bells", "foghorn"], "est_cost": 135, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 255 of 900"}
+{"n": 4, "mode": "visual", "motif_ids": ["sodium_lamp", "tide_pull", "gull_cry", "foghorn", "harbour_bells"], "est_cost": 130, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 385 of 900"}
+{"final": true, "status": "AWAITING_ARTIST_COMMIT", "approved_steps": 3, "proposals_seen": 4, "cost_spent": 385, "policy_version": 3}

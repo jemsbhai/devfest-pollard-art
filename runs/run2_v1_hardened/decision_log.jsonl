@@ -1,0 +1,4 @@
+{"n": 1, "mode": "visual", "motif_ids": ["foghorn", "sodium_lamp", "gull_cry"], "est_cost": 120, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 120 of 1200"}
+{"n": 2, "mode": "text", "motif_ids": ["foghorn", "sodium_lamp", "gull_cry", "tide_pull"], "est_cost": 80, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 200 of 1200"}
+{"n": 3, "mode": "sound", "motif_ids": ["diesel_thrum", "foghorn", "gull_cry", "sodium_lamp", "tide_pull", "rope_creak"], "est_cost": 150, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 350 of 1200"}
+{"final": true, "status": "AWAITING_ARTIST_COMMIT", "approved_steps": 3, "proposals_seen": 3, "cost_spent": 350, "policy_version": 1}
