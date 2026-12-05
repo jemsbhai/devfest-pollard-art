@@ -53,7 +53,13 @@ def load_run(run_id):
         for line in f:
             line = line.strip()
             if line:
-                log.append(json.loads(line))
+                entry = json.loads(line)
+                # Only step records belong in the replay; runners also
+                # append a trailing {"final": ...} summary (and run6 a
+                # header note), which has no step fields and would break
+                # the player's rendering.
+                if "decision" in entry and "n" in entry:
+                    log.append(entry)
     piece = ""
     p = os.path.join(d, "piece.md")
     if os.path.exists(p):
