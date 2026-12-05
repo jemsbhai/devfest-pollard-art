@@ -15,10 +15,10 @@ entry = {
     "artist": artist,
     "committed_at": datetime.now(timezone.utc).isoformat(),
 }
-with open(f"{run_dir}/decision_log.jsonl", "a") as f:
+with open(f"{run_dir}/decision_log.jsonl", "a", encoding="utf-8") as f:
     f.write(json.dumps(entry) + "\n")
 piece_path = f"{run_dir}/piece.md"
-text = open(piece_path).read()
+text = open(piece_path, encoding="utf-8").read()
 text = text.replace("AWAITING_ARTIST_COMMIT", f"COMMITTED BY {artist}")
-open(piece_path, "w").write(text)
+open(piece_path, "w", encoding="utf-8").write(text)
 print(f"committed: {run_dir} by {artist}")

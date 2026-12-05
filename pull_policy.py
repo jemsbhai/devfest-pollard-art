@@ -55,7 +55,7 @@ def main():
         print("Out of range.")
         sys.exit(1)
     policy = items[pick - 1]["policy"]
-    with open("policy.json", "w") as f:
+    with open("policy.json", "w", encoding="utf-8") as f:
         json.dump(policy, f, indent=2)
     print(f"Saved policy.json: {policy.get('title') or '(untitled)'}")
     print("Run it with: python3 run_audience.py policy.json runs/run_audience gpt-oss:120b-cloud")

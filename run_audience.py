@@ -45,7 +45,7 @@ def chat(model, messages):
 def main():
     policy_path, out_dir, model = sys.argv[1], sys.argv[2], sys.argv[3]
     os.makedirs(out_dir, exist_ok=True)
-    policy = json.load(open(policy_path))
+    policy = json.load(open(policy_path, encoding="utf-8"))
     gov = Governor(policy)
     steps = STEPS[policy["medium"]]
 
@@ -108,7 +108,7 @@ Budget: at most {policy['budget']['max_proposals']} proposals, total cost at mos
         print("turn limit reached")
 
     gov.write_log(f"{out_dir}/decision_log.jsonl")
-    with open(f"{out_dir}/piece.md", "w") as f:
+    with open(f"{out_dir}/piece.md", "w", encoding="utf-8") as f:
         f.write(f"# {policy['title']}\n\n")
         for i, step in enumerate(gov.approved_steps, 1):
             f.write(f"## Step {i} ({step['mode']}; treatment: {step.get('treatment')}; "
@@ -119,7 +119,7 @@ Budget: at most {policy['budget']['max_proposals']} proposals, total cost at mos
                 f"Proposals: {gov.proposals_seen}, approved: {len(gov.approved_steps)}._\n")
     visual = [s["content"] for s in gov.approved_steps if s["mode"] == "visual"]
     if visual:
-        with open(f"{out_dir}/prompt.txt", "w") as f:
+        with open(f"{out_dir}/prompt.txt", "w", encoding="utf-8") as f:
             f.write(visual[0].strip() + "\n")
     print(f"piece + log written to {out_dir}")
 

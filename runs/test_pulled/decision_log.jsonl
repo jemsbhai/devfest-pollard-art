@@ -1,0 +1,2 @@
+{"n": 1, "mode": "visual", "motif_ids": ["causeway_lights", "rain_slick_asphalt", "palm_silhouette", "neon_reflection", "distant_thunder"], "treatment": "pencil_sketch", "est_cost": 100, "decision": "APPROVED", "reason": "WITHIN_POLICY", "detail": "spend now 100 of 600"}
+{"final": true, "status": "AWAITING_ARTIST_COMMIT", "approved_steps": 1, "proposals_seen": 1, "cost_spent": 100, "policy_version": 1}

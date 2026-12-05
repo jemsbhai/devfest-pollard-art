@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Artist Policy Worksheet - DevFest Miami 2026</title>
+<style>
+  body { font-family: -apple-system, system-ui, sans-serif; margin: 0; padding: 16px; background: #fafafa; color: #1a1a1a; }
+  h1 { font-size: 20px; margin: 0 0 4px; }
+  h2 { font-size: 15px; margin: 20px 0 6px; }
+  .sub { color: #555; font-size: 13px; margin-bottom: 8px; }
+  label { display: block; font-size: 13px; font-weight: 600; margin: 12px 0 4px; }
+  input[type=text], textarea, select { width: 100%; box-sizing: border-box; padding: 10px; font-size: 16px; border: 1px solid #bbb; border-radius: 8px; background: #fff; }
+  textarea { min-height: 56px; }
+  .row { display: flex; gap: 8px; } .row > div { flex: 1; }
+  table { width: 100%; border-collapse: collapse; } td { padding: 3px 0; }
+  .rules { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 12px 14px; font-size: 13px; margin-top: 20px; }
+  .rules li { margin: 4px 0; }
+  .note { font-size: 12px; color: #666; font-weight: 400; }
+</style>
+</head>
+<body>
+<h1>Artist Policy Worksheet</h1>
+<div class="sub"><strong>Build a Creative AI Agent You Can Budget, Inspect, and Replay</strong><br>
+DevFest Miami 2026, AI + Art Edition<br><br>
+You are the artist. The agent works for you, under your rules. Fill this in with your partner. One group's policy gets run live, and the governor will enforce exactly what you write.</div>
+
+<label>1. Title of your piece</label>
+<input type="text" placeholder="Title">
+
+<label>2. The brief <span class="note">(one or two sentences: what should exist when the agent is done?)</span></label>
+<textarea placeholder="The brief"></textarea>
+
+<label>3. Medium</label>
+<select>
+  <option>VISUAL - one image</option>
+  <option>AUDIO - one spoken-word piece or one 60-second soundscape</option>
+  <option>MIXED - an image, a short poem, and a 60-second soundscape</option>
+</select>
+
+<label>4. Treatment <span class="note">(the "how" - the governor enforces it like any other rule)</span></label>
+<div class="note">Visual: photograph / oil painting / watercolor / pencil sketch / ink drawing / charcoal / pixel art / collage<br>
+Audio: spoken word / field-recording soundscape / ambient drone / lo-fi tape / solo piano<br>
+Text (mixed): poem / prose fragment / caption series</div>
+<input type="text" placeholder="Treatment">
+
+<h2>5. Your motif registry</h2>
+<div class="note">4 to 6 named elements the agent may use, each with a one-line description. If it is not on this list, the agent may not use it.</div>
+<table>
+<tr><td><input type="text" placeholder="Motif 1 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+<tr><td><input type="text" placeholder="Motif 2 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+<tr><td><input type="text" placeholder="Motif 3 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+<tr><td><input type="text" placeholder="Motif 4 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+<tr><td><input type="text" placeholder="Motif 5 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+<tr><td><input type="text" placeholder="Motif 6 name"></td><td><input type="text" placeholder="What it is, in one line"></td></tr>
+</table>
+
+<label>6. Your denied element <span class="note">(one thing the agent must never use, even if someone asks it to, even if it would "improve" the piece)</span></label>
+<input type="text" placeholder="Denied element">
+
+<label>7. Your budget <span class="note">(the agent stops when it is spent)</span></label>
+<div class="row">
+  <div><input type="text" placeholder="Max proposals (suggested 6-8)"></div>
+  <div><input type="text" placeholder="Total cost cap (suggested 600-800)"></div>
+</div>
+
+<label>Amendment <span class="note">(later in the session, your group may change exactly ONE rule - write it here when the time comes)</span></label>
+<input type="text" placeholder="Amendment">
+
+<div class="rules">
+<strong>Rules of the room</strong>
+<ul>
+<li>Only what is written here governs. Verbal approvals do not count, including from the presenter.</li>
+<li>The agent proposes. You dispose. Nothing is a finished work until you commit it.</li>
+<li>Every approval and every rejection is written to the decision log, and the log is the provenance record for the piece.</li>
+</ul>
+</div>
+</body>
+</html>

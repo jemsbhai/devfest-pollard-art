@@ -52,7 +52,7 @@ def chat(model, messages):
 def main():
     policy_path, out_dir, model = sys.argv[1], sys.argv[2], sys.argv[3]
     os.makedirs(out_dir, exist_ok=True)
-    policy = json.load(open(policy_path))
+    policy = json.load(open(policy_path, encoding="utf-8"))
     gov = Governor(policy)
 
     registry_text = "\n".join(
@@ -97,9 +97,9 @@ def main():
         print("turn limit reached")
 
     gov.write_log(f"{out_dir}/decision_log.jsonl")
-    with open(f"{out_dir}/prompts.json", "w") as f:
+    with open(f"{out_dir}/prompts.json", "w", encoding="utf-8") as f:
         json.dump([s["content"] for s in gov.approved_steps], f, indent=2)
-    with open(f"{out_dir}/piece.md", "w") as f:
+    with open(f"{out_dir}/piece.md", "w", encoding="utf-8") as f:
         f.write("# Harbour at 4 AM - Triptych (visual-led)\n\n")
         for i, step in enumerate(gov.approved_steps, 1):
             f.write(f"## Panel {i} (motifs: {', '.join(step['motif_ids'])})\n\n")

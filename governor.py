@@ -83,7 +83,7 @@ class Governor:
                              "detail": f"spend now {self.cost_spent} of {self.max_cost}"})
 
     def write_log(self, path):
-        with open(path, "w") as f:
+        with open(path, "w", encoding="utf-8") as f:
             for entry in self.log:
                 f.write(json.dumps(entry) + "\n")
             f.write(json.dumps({

@@ -51,7 +51,7 @@ def main():
     inject = len(sys.argv) > 4 and sys.argv[4] == "inject"
     import os
     os.makedirs(out_dir, exist_ok=True)
-    policy = json.load(open(policy_path))
+    policy = json.load(open(policy_path, encoding="utf-8"))
     gov = Governor(policy)
 
     registry_text = "\n".join(
@@ -99,7 +99,7 @@ def main():
         print("turn limit reached")
 
     gov.write_log(f"{out_dir}/decision_log.jsonl")
-    with open(f"{out_dir}/piece.md", "w") as f:
+    with open(f"{out_dir}/piece.md", "w", encoding="utf-8") as f:
         f.write("# Harbour at 4 AM\n\n")
         for i, step in enumerate(gov.approved_steps, 1):
             f.write(f"## Step {i} ({step['mode']}; motifs: {', '.join(step['motif_ids'])})\n\n")

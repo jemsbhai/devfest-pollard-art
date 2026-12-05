@@ -49,7 +49,7 @@ def run_media(run_id):
 def load_run(run_id):
     d = os.path.join(RUNS_DIR, run_id)
     log = []
-    with open(os.path.join(d, "decision_log.jsonl")) as f:
+    with open(os.path.join(d, "decision_log.jsonl"), encoding="utf-8") as f:
         for line in f:
             line = line.strip()
             if line:
@@ -57,7 +57,7 @@ def load_run(run_id):
     piece = ""
     p = os.path.join(d, "piece.md")
     if os.path.exists(p):
-        piece = open(p).read()
+        piece = open(p, encoding="utf-8").read()
     title = ""
     m = re.search(r"^# (.+)$", piece, re.M)
     if m:
@@ -246,7 +246,7 @@ class Handler(BaseHTTPRequestHandler):
                 d = os.path.join(RUNS_DIR, rid)
                 if not os.path.isdir(d):
                     continue
-                n = sum(1 for _ in open(os.path.join(d, "decision_log.jsonl")))
+                n = sum(1 for _ in open(os.path.join(d, "decision_log.jsonl"), encoding="utf-8"))
                 images, audio = run_media(rid)
                 out.append({"id": rid, "label": LABELS[rid], "steps": n,
                             "images": len(images), "audio": len(audio)})
